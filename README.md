@@ -1,6 +1,8 @@
 # JustGoUp places
 
-Gyms and crags for the JustGoUp Garmin watch app. The watch downloads `places.json` only when you choose **Settings › Gym / crag › Update gym list**, then matches your position against it on the watch (within 300 m). Nothing about your position is sent anywhere.
+Gyms and crags for the JustGoUp Garmin watch app. One file per region, listed in `regions.json` as `[id, name, centre lat, centre lon, file]` (Darmstadt: `places.json`). Every region is also built into the app, so the watch knows its places from the first start; you pick the region at the first start or in **Settings › Gym / crag › Region**. The watch downloads a newer copy of its region's file when you choose **Update gym list**, or every 3 months with **Auto-update** on. It matches your position on the watch (within 300 m). Nothing about your position is sent anywhere.
+
+New region (requests come in as GitHub issues, "Region request" form): `python3 tools/build_places.py LAT LON RADIUS_KM "Name +50 km" places/<id>.json`, add it to `regions.json`, upload both, and rebuild the app so it is built in.
 
 ## Format
 
@@ -17,3 +19,7 @@ Each place: `[name, latitude, longitude, "g" for gym or "c" for crag]`. Names lo
 - Update the `updated` date, commit, then choose **Update gym list** on the watch.
 
 The first version was generated from OpenStreetMap (© OpenStreetMap contributors, ODbL) with `tools/build_places.py` in the app's repository.
+
+## Requests
+
+People ask for a region or a fix through the issue forms in `.github/ISSUE_TEMPLATE` ("Region request", "Fix or add a place"). A new region only needs its file and a line in `regions.json`: watches pick it up under **Region › More regions** without an app update.

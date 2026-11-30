@@ -1,0 +1,38 @@
+name: Region request
+description: Ask for the gyms and crags of your area in the JustGoUp watch app
+title: "Region: "
+labels: ["region request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for using JustGoUp! Each region is a list of gyms and crags (from OpenStreetMap) that the watch matches to your position, on the watch itself.
+        Once the region is added, it appears on the watch under **Settings › Gym / crag › Region › More regions** (phone connected).
+  - type: input
+    id: area
+    attributes:
+      label: City or area
+      description: The town the region should be centred on, with the country
+      placeholder: "Lyon, France"
+    validations:
+      required: true
+  - type: dropdown
+    id: radius
+    attributes:
+      label: Radius
+      options:
+        - 50 km
+        - 25 km
+        - 100 km
+    validations:
+      required: true
+  - type: textarea
+    id: places
+    attributes:
+      label: Gyms or crags that must be on it (optional)
+      description: Names, and a Google Maps link or coordinates if you have them
+  - type: input
+    id: watch
+    attributes:
+      label: Your watch (optional)
+      placeholder: "fēnix 7 Pro"
