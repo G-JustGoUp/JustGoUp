@@ -1,0 +1,30 @@
+name: Fix or add a place
+description: A gym or crag is missing, has the wrong name or the wrong position
+title: "Place: "
+labels: ["place fix"]
+body:
+  - type: input
+    id: region
+    attributes:
+      label: Region
+      placeholder: "Darmstadt +50 km"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name of the gym or crag
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Position
+      description: Google Maps link, or coordinates (right-click the spot in Google Maps to copy them)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      placeholder: "Missing / wrong name / wrong position"
