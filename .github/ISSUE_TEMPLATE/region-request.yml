@@ -6,33 +6,20 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for using JustGoUp! Each region is a list of gyms and crags (from OpenStreetMap) that the watch matches to your position, on the watch itself.
+        Thanks for using JustGoUp! Each region is a list of gyms and crags (from OpenStreetMap) that the watch matches to your position, on the watch itself. Regions follow official borders, e.g. **DE-Hessen** (Germany, Hessen).
         Once the region is added, it appears on the watch under **Settings › Gym / crag › Region › More regions** (phone connected).
   - type: input
-    id: area
+    id: country
     attributes:
-      label: City or area
-      description: The town the region should be centred on, with the country
-      placeholder: "Lyon, France"
+      label: Country
+      placeholder: "France"
     validations:
       required: true
-  - type: dropdown
-    id: radius
-    attributes:
-      label: Radius
-      options:
-        - 50 km
-        - 25 km
-        - 100 km
-    validations:
-      required: true
-  - type: textarea
-    id: places
-    attributes:
-      label: Gyms or crags that must be on it (optional)
-      description: Names, and a Google Maps link or coordinates if you have them
   - type: input
-    id: watch
+    id: region
     attributes:
-      label: Your watch (optional)
-      placeholder: "fēnix 7 Pro"
+      label: Region
+      description: The state, province or region within the country
+      placeholder: "Auvergne-Rhône-Alpes"
+    validations:
+      required: true
