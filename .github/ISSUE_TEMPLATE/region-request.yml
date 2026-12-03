@@ -1,12 +1,12 @@
 name: Region request
-description: Ask for the gyms and crags of your area in the JustGoUp watch app
+description: Ask for the climbing gyms of your area in the JustGoUp watch app
 title: "Region: "
 labels: ["region request"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for using JustGoUp! Each region is a list of gyms and crags (from OpenStreetMap) that the watch matches to your position, on the watch itself. Regions follow official borders, e.g. **DE-Hessen** (Germany, Hessen).
+        Thanks for using JustGoUp! Each region is a list of climbing gyms (from OpenStreetMap) that the watch matches to your position, on the watch itself. Regions follow official borders: a region of a big country, e.g. **DE-HE** (Germany, Hessen), or a whole small country, e.g. **AT-ALL**.
         Once the region is added, it appears on the watch under **Settings › Gym / crag › Region › More regions** (phone connected).
   - type: input
     id: country
