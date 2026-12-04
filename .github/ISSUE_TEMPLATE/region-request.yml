@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for using JustGoUp! Each region is a list of climbing gyms (from OpenStreetMap) that the watch matches to your position, on the watch itself. Regions follow official borders: a region of a big country, e.g. **DE-HE** (Germany, Hessen), or a whole small country, e.g. **AT-ALL**.
-        Once the region is added, it appears on the watch under **Settings › Gym / crag › Region › More regions** (phone connected).
+        Once the region is added, it appears on the watch under **Settings › Gym Selection › Region › More regions** (phone connected).
   - type: input
     id: country
     attributes:
