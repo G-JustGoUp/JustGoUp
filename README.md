@@ -52,3 +52,9 @@ The lists are generated from OpenStreetMap (© OpenStreetMap contributors, ODbL)
 ## Requests
 
 People ask for a region or a fix through the issue forms in `.github/ISSUE_TEMPLATE` ("Region request", "Fix or add a place").
+
+## App version
+
+`app-version.json` holds the JustGoUp version live in the Connect IQ Store, e.g. `{"v":"1.0.4"}`.
+From 1.0.4 the watch reads it once a day through the phone and shows "Update … in Connect IQ" on its
+start screen when the store has a newer version. Change it only after Garmin has approved the new version.
