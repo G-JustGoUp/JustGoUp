@@ -16,7 +16,7 @@ Older files, kept so watches with older app versions still update (not listed in
 | Italy (with San Marino, Malta) | IT North-West, IT North-East, IT Centre-South |
 | Spain, Portugal, Andorra | ES East + AD, ES West + PT |
 | United Kingdom, Ireland | GB North + IE, GB South + Wales |
-| Rest of Europe | Benelux, Nordics, Central Europe (CZ SK HU), PL + Baltics, South-East Europe |
+| Rest of Europe | Benelux, Nordics, Central Europe (CZ SK HU), PL, Baltics + Belarus, South-East Europe |
 | United States | US Northeast, US Midwest, US South, US Mountain, US Pacific (Census regions; the West split into its two divisions) |
 | Canada | CA Canada |
 
