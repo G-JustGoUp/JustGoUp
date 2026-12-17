@@ -1,0 +1,11 @@
+# justdostuff.eu serves this repository's gym lists at https://justdostuff.eu/justgoup/data/<file>.json
+# (JustGoUp 1.0.8 and later read them there; older versions read GitHub Pages, which stays on).
+# cPanel Git Version Control clones this repository to ~/repositories/JustGoUp; "Deploy HEAD Commit"
+# (and the 15-minute cron) copies every .json file here into the site. The site's own settings for that
+# folder (JSON type, caching) come from the JustDashboards repository (web/public/justgoup/data/.htaccess).
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/justdost/public_html/justgoup/data/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -f *.json $DEPLOYPATH
