@@ -2,6 +2,8 @@
 
 Climbing gyms for the JustGoUp Garmin watch app, one file per region. A region joins neighbouring official areas (states, regions, countries) along official groupings, so each list holds up to about 200 gyms: few lists, each small enough for the watch's memory. Examples: **DE South-West** (`de-sw.json`: Baden-Württemberg, Hessen, Rheinland-Pfalz, Saarland), **Benelux** (`benelux.json`), **AT Austria** (`at-all.json`). `regions.json` lists them as `[id, name, lat, lon, file]`, where lat/lon is the middle of the region's gyms (the watch lists the nearest regions first).
 
+The files are served at `https://justdostuff.eu/justgoup/data/<file>` (JustGoUp 1.0.8 and later) and, for older app versions, on GitHub Pages (`https://g-justgoup.github.io/JustGoUp/<file>`). This repository is the only copy to edit: pushing to `main` updates both within 15 minutes (`.cpanel.yml`).
+
 The app knows the region names (`regions.json` is built in); a region's file downloads through the phone when you pick it at the first start or in **Settings › Gym Selection › Region**, so the watch holds only its own region. The watch downloads a newer copy of its region's file when you choose **Update gym list**, or every 3 months with **Auto-update** on. It matches your position on the watch (within 300 m). Nothing about your position is sent anywhere.
 
 Older files, kept so watches with older app versions still update (not listed in `regions.json`): the 16 German state lists (`de-he.json` …, JustGoUp 1.0.3) and `places.json` (the "Darmstadt +50 km" list, now the Hessen gyms). JustGoUp 1.0.4 moves those watches to the list their state is in.
