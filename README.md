@@ -58,5 +58,5 @@ People ask for a region or a fix through the issue forms in `.github/ISSUE_TEMPL
 ## App version
 
 `app-version.json` holds the JustGoUp version live in the Connect IQ Store, e.g. `{"v":"1.0.4"}`.
-From 1.0.4 the watch reads it once a day through the phone and shows "Update … in Connect IQ" on its
+From 1.0.4 the watch reads it through the phone (1.0.4–1.0.5: once a day; from 1.0.6: at every app start) and shows "Update … in Connect IQ" on its
 start screen when the store has a newer version. Change it only after Garmin has approved the new version.
